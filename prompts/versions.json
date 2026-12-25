@@ -1,0 +1,21 @@
+{
+  "active_version": "v1.1",
+  "versions": [
+    {
+      "version": "v1.0",
+      "file": "v1.0.md",
+      "notes": "Baseline prompt: handles clear preference calls but lacks explicit guardrails for noisy ASR brand errors, single clarifying question, extra numbers, and speaking for Sharif.",
+      "fixed_cases": ["clear"],
+      "broke_cases": ["noisy", "ambiguous"],
+      "created_at": "2026-12-25T00:00:00Z"
+    },
+    {
+      "version": "v1.1",
+      "file": "v1.1.md",
+      "notes": "Added strict no-guess rules for noisy/mixed FA-EN ASR, single clarifying question for ambiguous requests, explicit refusal for payments/extra numbers/email/sales/Sharif representation, and clean opt-out exit.",
+      "fixed_cases": ["clear", "noisy", "ambiguous", "out_of_scope"],
+      "broke_cases": [],
+      "created_at": "2026-12-25T00:05:00Z"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Daily Car-Preference Voice Agent",
+  "description": "Minimalist bilingual (FA/EN) studio, scheduler, and evaluation console for the Sharif University Daily Car-Preference Outbound Voice Agent.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
